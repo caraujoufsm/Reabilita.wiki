@@ -1,1 +1,1 @@
-Welcome to the Reabilita wiki!
+Nesta página você encontrará informações sobre o sistema que está sendo desenvolvido.
