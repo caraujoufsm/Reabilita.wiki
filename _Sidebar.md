@@ -1,0 +1,2 @@
+- Home
+- Informações sobre o projeto
