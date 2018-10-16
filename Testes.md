@@ -26,3 +26,6 @@ As tarefas abaixo são de responsabilidade do administrador, logo sugiro que ace
 > Deletar um paciente específico.
 - Na aba informações(menu lateral), serão apresentados alguns pacientes, caso contrário, repita a tarefa 1. 
 - Para efetuar essa tarefa, clique no botão vermelho com simbolo de uma "lixeira" que aparece na tabela na coluna "Ações".
+
+## Pós-Teste
+> Após efetuar os testes, peço que acessem e respondam o seguinte formulário: [Formulário](https://docs.google.com/forms/d/e/1FAIpQLScPZw0WUHrFWdxuRaj8zSxzk-11nuKv6edWMiuhr6RWsSfOBw/viewform)
